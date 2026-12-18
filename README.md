@@ -59,6 +59,18 @@ Independent research software and technical manuscript. Not peer reviewed.
 
 ---
 
+## Quantitative research · When correlations jump
+
+How much noise would you accept to detect a change sooner? I simulated eight assets with a known jump in return correlation and compared five rolling windows across 100 random seeds.
+
+[![Rolling estimates of synthetic return correlation for seed 42, comparing 10 and 90 days](./correlation-windows.svg)](https://amirtheodile07.github.io/quant/)
+
+The 90-day estimate was steadier before the jump. In the first 20 days afterward, its root mean squared error was 0.578, compared with 0.286 for the 10-day estimate.
+
+[Run the interactive simulation](https://amirtheodile07.github.io/quant/) · [Explore the model and tests](https://github.com/amirtheodile07/amirtheodile07.github.io/tree/main/quant)
+
+---
+
 ## Selected Scientific Visualizations
 
 <table>
