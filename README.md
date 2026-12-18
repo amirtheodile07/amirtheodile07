@@ -1,13 +1,11 @@
 
 # Amir Isaac Theodile
 
-**Applied Physics · Theoretical Cosmology · Computational Astrophysics**
+Applied Physics at Binghamton University · Class of 2028
 
-Undergraduate researcher at Binghamton University interested in the mathematical and computational foundations of the universe.
+I study dark matter and the early universe. My independent projects explore scalar fields, stochastic processes and how to tell structure from noise in financial data.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/amirtheodile/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-222222?style=flat-square&logo=github)](https://amirtheodile07.github.io)
-[![Email](https://img.shields.io/badge/Email-Contact-444444?style=flat-square&logo=gmail)](mailto:atheodile@binghamton.edu)
+[Portfolio](https://amirtheodile07.github.io/) · [Physics simulations](https://github.com/amirtheodile07/cosmological-field-dynamics) · [Quantitative experiments](https://amirtheodile07.github.io/lab/) · [LinkedIn](https://www.linkedin.com/in/amirtheodile/) · [Email](mailto:atheodile@binghamton.edu)
 
 ---
 
@@ -22,6 +20,29 @@ Undergraduate researcher at Binghamton University interested in the mathematical
 <p align="center">
   <i>Nonlinear relativistic soliton interactions in classical scalar field theory.</i>
 </p>
+
+## Quantitative experiments
+
+| Experiment | Question |
+|---|---|
+| [Random matrices](https://amirtheodile07.github.io/lab/#spectrum) | How far does a shared factor push the largest eigenvalue beyond a Marchenko–Pastur noise band? |
+| [Persistent homology](https://amirtheodile07.github.io/lab/#topology) | Which loops persist as the threshold changes in seven stocks’ correlation networks? |
+| [Volatility and pricing](https://amirtheodile07.github.io/lab/#options) | Can a two-state model produce a volatility smile and reproduce analytical prices by Monte Carlo? |
+| [Walk-forward validation](https://amirtheodile07.github.io/lab/#validation) | Does spectral filtering beat simple shrinkage on ten annual covariance forecasts? |
+
+[Reproducible calculations, data sources and limitations](https://github.com/amirtheodile07/amirtheodile07.github.io/tree/main/lab)
+
+### When correlations jump
+
+How much noise would you accept to detect a change sooner? I simulated eight assets with a known jump in return correlation and compared five rolling windows across 100 random seeds.
+
+[![Rolling estimates of synthetic return correlation for seed 42, comparing 10 and 90 days](./correlation-windows.svg)](https://amirtheodile07.github.io/quant/)
+
+The 90-day estimate was steadier before the jump. In the first 20 days afterward, its root mean squared error was 0.578, compared with 0.286 for the 10-day estimate.
+
+[Run the interactive simulation](https://amirtheodile07.github.io/quant/) · [Explore the model and tests](https://github.com/amirtheodile07/amirtheodile07.github.io/tree/main/quant)
+
+---
 
 ## Featured Project — Cosmological Field Dynamics
 
@@ -56,18 +77,6 @@ $$
 **[Source Code](https://github.com/amirtheodile07/cosmological-field-dynamics)** · **[Manuscript](https://github.com/amirtheodile07/cosmological-field-dynamics/blob/main/manuscript/cosmological_field_dynamics_manuscript.pdf)** · **[Software Release](https://github.com/amirtheodile07/cosmological-field-dynamics/releases/tag/v0.1.0)** · **[Numerical Results](https://github.com/amirtheodile07/cosmological-field-dynamics/tree/main/results)**
 
 Independent research software and technical manuscript. Not peer reviewed.
-
----
-
-## Quantitative research · When correlations jump
-
-How much noise would you accept to detect a change sooner? I simulated eight assets with a known jump in return correlation and compared five rolling windows across 100 random seeds.
-
-[![Rolling estimates of synthetic return correlation for seed 42, comparing 10 and 90 days](./correlation-windows.svg)](https://amirtheodile07.github.io/quant/)
-
-The 90-day estimate was steadier before the jump. In the first 20 days afterward, its root mean squared error was 0.578, compared with 0.286 for the 10-day estimate.
-
-[Run the interactive simulation](https://amirtheodile07.github.io/quant/) · [Explore the model and tests](https://github.com/amirtheodile07/amirtheodile07.github.io/tree/main/quant)
 
 ---
 
